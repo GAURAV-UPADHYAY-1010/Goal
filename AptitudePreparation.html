@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fun Placement Tracker</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      text-shadow: 2px 2px #fff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0 12px;
+    }
+
+    th, td {
+      padding: 14px;
+      text-align: center;
+      border: none;
+      font-size: 1rem;
+    }
+
+    th {
+      background: #ffecb3;
+      color: #444;
+      font-size: 1.1rem;
+      border-radius: 12px;
+    }
+
+    tr {
+      background: #fff;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      border-radius: 16px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    tr:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+    }
+
+    td input, td select, td textarea {
+      width: 90%;
+      padding: 8px;
+      font-size: 0.95rem;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      resize: none;
+    }
+
+    td input:focus, td select:focus, td textarea:focus {
+      border-color: #f8b500;
+      box-shadow: 0 0 6px #f8b500;
+    }
+
+    .completed {
+      background: linear-gradient(135deg, #a8e063, #56ab2f);
+      color: #fff;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    button {
+      padding: 10px 18px;
+      margin: 6px;
+      border: none;
+      border-radius: 10px;
+      background: #ff9800;
+      color: #fff;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #e68900;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>🎯 Fun Placement Prep Tracker 🎉</h1>
+
+  <table id="tracker">
+    <thead>
+      <tr>
+        <th>Topic 📚</th>
+        <th>Date 📅</th>
+        <th>Start Time ⏰</th>
+        <th>Duration ⏳</th>
+        <th>End Time 🏁</th>
+        <th>Status ✅</th>
+        <th>Notes 📝</th>
+        <th>Mark Completed ✔️</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>💻 Induction + Numerical Programming</td>
+        <td><input type="date"></td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option value="30">30 minutes</option>
+            <option value="45">45 minutes</option>
+            <option value="60">1 hour</option>
+            <option value="75">1 hour 15 minutes</option>
+            <option value="90">1 hour 30 minutes</option>
+            <option value="105">1 hour 45 minutes</option>
+            <option value="120">2 hours</option>
+          </select>
+        </td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </td>
+        <td><textarea rows="2"></textarea></td>
+        <td><input type="checkbox" class="complete"></td>
+      </tr>
+      <tr>
+        <td>🔢 Pattern Programming</td>
+        <td><input type="date"></td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option value="30">30 minutes</option>
+            <option value="45">45 minutes</option>
+            <option value="60">1 hour</option>
+            <option value="75">1 hour 15 minutes</option>
+            <option value="90">1 hour 30 minutes</option>
+            <option value="105">1 hour 45 minutes</option>
+            <option value="120">2 hours</option>
+          </select>
+        </td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </td>
+        <td><textarea rows="2"></textarea></td>
+        <td><input type="checkbox" class="complete"></td>
+      </tr>
+      <tr>
+        <td>🧮 Programming with Arrays</td>
+        <td><input type="date"></td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option value="30">30 minutes</option>
+            <option value="45">45 minutes</option>
+            <option value="60">1 hour</option>
+            <option value="75">1 hour 15 minutes</option>
+            <option value="90">1 hour 30 minutes</option>
+            <option value="105">1 hour 45 minutes</option>
+            <option value="120">2 hours</option>
+          </select>
+        </td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </td>
+        <td><textarea rows="2"></textarea></td>
+        <td><input type="checkbox" class="complete"></td>
+      </tr>
+      <tr>
+        <td>🧵 Programming with Strings</td>
+        <td><input type="date"></td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option value="30">30 minutes</option>
+            <option value="45">45 minutes</option>
+            <option value="60">1 hour</option>
+            <option value="75">1 hour 15 minutes</option>
+            <option value="90">1 hour 30 minutes</option>
+            <option value="105">1 hour 45 minutes</option>
+            <option value="120">2 hours</option>
+          </select>
+        </td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </td>
+        <td><textarea rows="2"></textarea></td>
+        <td><input type="checkbox" class="complete"></td>
+      </tr>
+      <tr>
+        <td>📊 Aptitude: Percentages, Ratios & Proportions</td>
+        <td><input type="date"></td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option value="30">30 minutes</option>
+            <option value="45">45 minutes</option>
+            <option value="60">1 hour</option>
+            <option value="75">1 hour 15 minutes</option>
+            <option value="90">1 hour 30 minutes</option>
+            <option value="105">1 hour 45 minutes</option>
+            <option value="120">2 hours</option>
+          </select>
+        </td>
+        <td><input type="time"></td>
+        <td>
+          <select>
+            <option>Not Started</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </td>
+        <td><textarea rows="2"></textarea></td>
+        <td><input type="checkbox" class="complete"></td>
+      </tr>
+      <!-- Add more rows for other topics with emojis -->
+    </tbody>
+  </table>
+
+  <div class="buttons">
+    <button onclick="saveData()">💾 Save Now</button>
+    <button onclick="resetData()">🔄 Reset</button>
+  </div>
+
+  <script>
+    const tracker = document.getElementById("tracker");
+
+    function saveData() {
+      const rows = [...tracker.querySelectorAll("tbody tr")];
+      const data = rows.map(row => {
+        const inputs = row.querySelectorAll("input, select, textarea");
+        return [...inputs].map(input => (input.type === "checkbox" ? input.checked : input.value));
+      });
+      localStorage.setItem("funTrackerData", JSON.stringify(data));
+      alert("Progress saved! 🎉");
+    }
+
+    function loadData() {
+      const data = JSON.parse(localStorage.getItem("funTrackerData"));
+      if (data) {
+        const rows = [...tracker.querySelectorAll("tbody tr")];
+        rows.forEach((row, i) => {
+          const inputs = row.querySelectorAll("input, select, textarea");
+          data[i]?.forEach((value, j) => {
+            if (inputs[j]) {
+              if (inputs[j].type === "checkbox") inputs[j].checked = value;
+              else inputs[j].value = value;
+            }
+          });
+          if (row.querySelector(".complete").checked) row.classList.add("completed");
+        });
+      }
+    }
+
+    function resetData() {
+      localStorage.removeItem("funTrackerData");
+      location.reload();
+    }
+
+    tracker.addEventListener("change", (e) => {
+      if (e.target.classList.contains("complete")) {
+        const row = e.target.closest("tr");
+        if (e.target.checked) row.classList.add("completed");
+        else row.classList.remove("completed");
+      }
+      saveData();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>
